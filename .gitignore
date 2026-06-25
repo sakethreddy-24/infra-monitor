@@ -1,0 +1,4 @@
+logs/*.log
+*.pid
+.env
+config/monitor.conf.local
