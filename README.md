@@ -8,19 +8,19 @@ automatically restarts failed ones, and sends webhook alerts on failures and rec
 ## How it works
 Monitor Daemon → Inspect all containers every N seconds
 
-↓
+       ↓
 
 Container unhealthy/stopped?
 
-↓
+       ↓
 
 Restart automatically (up to MAX_RESTART_ATTEMPTS)
 
-↓
+       ↓
 
 Send webhook alert (Slack/Discord)
 
-↓
+       ↓
 
 Log all events with timestamps
 ## Quick start
